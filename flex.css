@@ -1,0 +1,20 @@
+.dabba{
+    width: 800px;
+    height: 400px;
+    border: 2px solid black;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10%;
+
+}
+.class{
+    border: 1px solid black;
+    border-radius: 50%;
+    height: 90px;
+    width: 100px;
+   text-align: center;
+   padding-top: 20px;
+}

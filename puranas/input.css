@@ -1,0 +1,57 @@
+*{
+    background-image:url(https://media.istockphoto.com/id/165102644/photo/old-paper.jpg?s=612x612&w=0&k=20&c=W9yT9C4BqkrknYgR0nqK5L790p-9bj762fpGq3mmMo0=);
+    background-attachment : fixed;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.dabba{
+    border: 5px;
+    border-block-style: double;
+    color: rgb(8, 4, 126);
+}
+#head2{
+    color: #5f0303;
+}
+@font-face{
+    font-family: garamond;
+    src:url("garamond-italic.ttf");
+    font-style: italic;
+}
+#headi{
+    color: maroon;
+    font-style: italic;
+    font-size: xx-large;
+    text-align: center;
+    text-shadow:color(from rgb(80, 2, 2) srgb r g b);
+    font-variation-settings: "wdth" 70;
+}
+.head1{
+    color: rgb(75, 2, 2);
+    align-items: center;
+}
+#headimp{
+    color: rgb(22, 85, 22);
+}
+#gita{
+    color: rgb(4, 2, 78);
+    border-style: unset;
+}
+.cover{
+    vertical-align: middle;
+    align-items: center;
+    border-color: black solid;
+    border-style: dashed;
+}
+nav{
+    color: aliceblue;
+    border: 2mm;
+    border-color: black;
+    border-style: double;
+}
+#parent{
+    float:right;
+    margin:6% 
+}
+.image1{
+    float:left;
+}
